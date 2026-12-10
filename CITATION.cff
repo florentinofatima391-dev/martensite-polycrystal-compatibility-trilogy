@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+message: "AI-assisted three-paper martensite polycrystal trilogy and standalone clean-room verification archives (Gemini 4 Carbon + GPT 6.2 Astra); cite using the metadata below."
+title: "Grain-Boundary Compatibility, Triple-Junction Closure, Orthorhombic Twin Connectivity, and Uncertainty Certificates in Martensitic Polycrystals (Papers 1-3)"
+authors:
+  - family-names: "123456"
+    alias: "123456"
+license: "CC-BY-4.0"
+keywords:
+  - "martensitic phase transformations"
+  - "grain-boundary compatibility"
+  - "Ball and Galanopoulou conjecture"
+  - "triple junctions and Frank disclination angle"
+  - "orthorhombic twin connectivity"
+  - "interval arithmetic and Brouwer certificates"
+  - "SmallIN100 3D EBSD"
+  - "spectral elasticity and phase-field dynamics"

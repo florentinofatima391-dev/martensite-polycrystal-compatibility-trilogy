@@ -1,0 +1,28 @@
+{
+  "title": "Software & Clean-Room Verification Archives for Martensitic Polycrystal Grain-Boundary Compatibility, Triple-Junction Holonomy, and Orthorhombic Uncertainty Mechanics (Papers 1\u20133)",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "123456"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "martensite",
+    "grain-boundary compatibility",
+    "Ball and Galanopoulou conjecture",
+    "triple junctions",
+    "Frank wedge disclination",
+    "orthorhombic twin connectivity",
+    "interval arithmetic",
+    "Brouwer fixed-point certificate",
+    "SmallIN100 3D EBSD",
+    "BaTiO3",
+    "Fe70Pd30",
+    "Cu-Al-Ni",
+    "Ti-Ni-Cu B19",
+    "Gemini 4 Carbon",
+    "GPT 6.2 Astra"
+  ],
+  "description": "<p>Repository snapshot for the three-paper martensitic polycrystal trilogy and its three standalone verification archives: (1) Paper 1 disproves Ball &amp; Galanopoulou (2026, <code>10.1007/s10659-026-10238-9</code>) Section 3.4 eq. (39) (<code>r+s&gt;=5</code>), repairs prior Theorem 8's resultant proof, proves sharp small-strain linear Haar laws and <code>P(C_{3,3}(t)) -&gt; 1</code> as <code>t -&gt; 0+</code>, and identifies the directional <code>(E_2, E_4^lam)</code> threshold across 1,000 <code>SmallIN100</code> facets; (2) Paper 2 establishes coaxial <code>SO(2)</code> Frank wedge-disclination holonomy at 3D triple junctions, proves 0/5,593 representative (0/45,790 regular) <code>(E_3)^3</code> compatibility and 64/64 sampled <code>(E_4^lam)^3</code> exclusions (even when individual faces match), and couples elastocapillary grain-size scaling with 100^3-voxel 3D FFT spectral elasticity; (3) Paper 3 classifies six-well orthorhombic low-leaf laminates (<code>K_6</code> with affine rank drop on <code>alpha^2=(beta^2+gamma^2)/2</code> vs <code>K_{3,3}</code>, six exceptional face-diagonal surfaces, and straight-ray resonance dichotomy), builds a polyconvex/Brouwer error-ball certifier (19,200 queries), retrospectively audits O'Reilly et al. (2022) <code>BaTiO3</code> STEM/TKD traces and Miyazaki et al. (1982) <code>Cu-Al-Ni</code> bicrystals (20.502 deg vs 40 deg S2 discrepancy), and shows in 10 3D phase-field runs that directional stress-free exclusion does not suppress finite-time variant counts.</p><p><strong>Human Role, AI Models &amp; Public Data Provenance:</strong> Human contributor <code>123456</code> selected the problems, follow-up mechanical/experimental research branches, and two-track exposition design; <strong>Gemini 4 Carbon</strong> and <strong>GPT 6.2 Astra</strong> (via Codex) derived the proofs, authored the verification suites and manuscripts, and audited public datasets (AFRL/DREAM.3D/MTEX <code>SmallIN100_MeshStats.dream3d</code> commit <code>08457dad8dbfd27d47072e7587e395e62951950a</code>, O'Reilly et al. 2022 CC BY 4.0, Miyazaki et al. 1982, Otsuka &amp; Shimizu 1974, Fu et al. 2010, Cui-Shield-James 2004, Kimura et al. 2016, Nam et al. 1990 / Pushin et al. 2019).</p>"
+}

@@ -1,0 +1,9 @@
+Licensing Notice — Polycrystal Martensite Compatibility Trilogy Repository (Papers 1–3)
+
+1. Original Manuscripts, Figures, Summaries, and Verification Software
+   - Original manuscript text, vector figures, computed simulation outputs, and documentation created in this trilogy (submitted under public handle `123456`, generated and cross-audited with Gemini 4 Carbon and GPT 6.2 Astra) are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
+   - Original Python and C# verification and solver scripts packaged inside `martensite-certificates.zip`, `martensite-network-certificates.zip`, and `martensite-orthorhombic-uncertainty-certificates.zip` are dual-licensed under the MIT License and CC BY 4.0.
+
+2. Third-Party Open-Access Article & Upstream Benchmark Geometry Attribution
+   - `martensite-orthorhombic-uncertainty-certificates.zip` includes an unmodified copy of the open-access article by T. O'Reilly, K. Holsgrove, A. Gholinia, D. Woodruff, A. Bell, J. Huber, and M. Arredondo, *Acta Materialia* 235 (2022), 118096 (https://doi.org/10.1016/j.actamat.2022.118096), redistributed under its upstream CC BY 4.0 license with full author attribution.
+   - The raw 176.4 MB `SmallIN100_MeshStats.dream3d` volume (acquired by M. D. Uchic et al., AFRL, and distributed as an EBSD reconstruction benchmark by DREAM.3D and the MTEX repository at commit `08457dad8dbfd27d47072e7587e395e62951950a`) is not redistributed in raw HDF5 form; extracted facet/junction coordinate tuples in the supplements carry full upstream attribution as documented in `AI_AND_DATA_PROVENANCE.md` and can be regenerated directly from the upstream `.dream3d` file via the included replay scripts.
