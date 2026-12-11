@@ -5,11 +5,30 @@ title: "Grain-Boundary Compatibility, Triple-Junction Closure, Orthorhombic Twin
 authors:
   - family-names: "123456"
     alias: "123456"
+    orcid: "https://orcid.org/0009-0009-5998-7771"
+repository-code: "https://github.com/florentinofatima391-dev/martensite-polycrystal-compatibility-trilogy"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25069303"
+    description: "Companion Paper 1 (Zenodo Preprint DOI)"
+  - type: doi
+    value: "10.5281/zenodo.25069469"
+    description: "Companion Paper 2 (Zenodo Preprint DOI)"
+  - type: doi
+    value: "10.5281/zenodo.25069606"
+    description: "Companion Paper 3 (Zenodo Preprint DOI)"
 license: "CC-BY-4.0"
 keywords:
+  - "Martensitic polycrystals"
+  - "Nonlinear elasticity"
+  - "Calculus of variations"
+  - "Shape memory alloys"
+  - "Rank-one compatibility"
+  - "Gradient Young measures"
   - "martensitic phase transformations"
   - "grain-boundary compatibility"
   - "Ball and Galanopoulou conjecture"
+  - "arXiv:2607.12572"
   - "triple junctions and Frank disclination angle"
   - "orthorhombic twin connectivity"
   - "interval arithmetic and Brouwer certificates"
