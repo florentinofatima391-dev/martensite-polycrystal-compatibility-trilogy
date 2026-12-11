@@ -1,8 +1,8 @@
 509a2752e7df677084ddab1ff78963206e0dc91d5c8454b63809162642d529c7        3004  .zenodo.json
-0711108de8ad343988b57a21ebd2513670387e4e9e5544112332ccd0b72d5693        5756  AI_AND_DATA_PROVENANCE.md
+b4cc8c4d49c949c799aacd3bc26d4d32049e20d746e403d3581105b3d0ab80de        7313  AI_AND_DATA_PROVENANCE.md
 b9e598c8a9e1e3646fdafc9fd04f4a697b6fcea73a3bc7a5ac4fd0c5d6fb8701         797  CITATION.cff
 5d8f2b7e422d11c7c87858fef17665b561edaa1625377eb65c4eb49540479d7a        1759  LICENSE
-d1acc97c11a0728bf11699f1e689bf9b528059ab8e95ed84ac127787ae4e582b       10154  llms.txt
+2d003d62a5f4f5bb353b92cd61fbd2a2172ac4888a9369c0ece5a6d18c595284       11042  llms.txt
 330e5dafa09640a37d9d07ec2ec8acecc7de17c4032d96fa3c8b2c5727117971     6517162  paper1_bicrystal_compatibility/martensite-certificates.zip
 71e84a1e18324fc93aaef1b6a5b72c5ee6c244f70408bc7e40de65185ab4add4      853605  paper1_bicrystal_compatibility/Martensitic_Grain_Boundary_Compatibility.pdf
 dff3adb3374ebae76bd406c7fa9b1b45ecfb7fef748d281b69763f11454ccd66      854795  paper1_bicrystal_compatibility/Martensitic_Grain_Boundary_Compatibility_attributed.pdf
@@ -15,4 +15,4 @@ d3c6bcc7b7707087820160678d43802ace1937a8aa129b0e740038ec5c3a7615        2389  pa
 ce904b49858bc6b7c97ff979ec38d434f2db0984ddd61367eb50dd4d078400b3      723801  paper3_orthorhombic_uncertainty_dynamics/Martensitic_Orthorhombic_and_Uncertainty_Mechanics.pdf
 8df374579e708d7c06365b302a24db04beec990676218b067c6282c93241b0de      728911  paper3_orthorhombic_uncertainty_dynamics/Martensitic_Orthorhombic_and_Uncertainty_Mechanics_attributed.pdf
 7bb738978efb3d98cd88bbf92d1f8062b11c0b79b3372cf2b764504bfd878824        1989  paper3_orthorhombic_uncertainty_dynamics/REPLAY_GUIDE.md
-a56df4da6fb00a222832ba82a9bb79c5b83035a0a88eac1841a32d9b4c47968b       18352  README.md
+f3615359e4149b478b5a8bd6439c380042559376fa6beb959dd64b88b8652999       19971  README.md
