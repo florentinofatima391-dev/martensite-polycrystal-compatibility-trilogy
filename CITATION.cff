@@ -17,6 +17,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25069606"
     description: "Companion Paper 3 (Zenodo Preprint DOI)"
+  - type: doi
+    value: "10.5281/zenodo.25182005"
+    description: "Companion Paper 4 (Zenodo Preprint DOI)"
 license: "CC-BY-4.0"
 keywords:
   - "Martensitic polycrystals"
