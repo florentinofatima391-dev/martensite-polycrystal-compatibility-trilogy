@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
-message: "AI-assisted three-paper martensite polycrystal trilogy and standalone clean-room verification archives (Gemini 4 Carbon + GPT 6.2 Astra); cite using the metadata below."
-title: "Grain-Boundary Compatibility, Triple-Junction Closure, Orthorhombic Twin Connectivity, and Uncertainty Certificates in Martensitic Polycrystals (Papers 1-3)"
+message: "AI-assisted four-paper martensite polycrystal series and standalone clean-room verification archives (Gemini 4 Carbon + GPT 6.2 Astra / GPT 6.3 Astra); cite using the metadata below."
+title: "Grain-Boundary Compatibility, Triple-Junction Closure, Orthorhombic Twin Connectivity, Uncertainty Certificates, and Four-Leaf Universality in Martensitic Polycrystals (Papers 1-4)"
 authors:
   - family-names: "123456"
     alias: "123456"
@@ -25,6 +25,8 @@ keywords:
   - "Shape memory alloys"
   - "Rank-one compatibility"
   - "Gradient Young measures"
+  - "Four-leaf universality"
+  - "Topological degree"
   - "martensitic phase transformations"
   - "grain-boundary compatibility"
   - "Ball and Galanopoulou conjecture"
